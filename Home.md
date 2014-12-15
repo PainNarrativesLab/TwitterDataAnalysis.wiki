@@ -1,6 +1,7 @@
 #Twitter data analysis
 ***
 ## Project purpose
+In this portion of the project we comb through well over a million pain-related tweets in search of patterns in pain expression and comorbidities. 
 
 ## Student involvement
 ### Technologies
