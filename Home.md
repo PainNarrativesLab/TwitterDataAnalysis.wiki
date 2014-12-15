@@ -16,5 +16,14 @@ This aspect makes heavy use of the following python libraries:
 * Pandas (statistical analysis)
 * Seaborn (data visualization)
 
+### Kinds of involvement
+Any CSUN student is invited to be involved with this project. All contributions will be publicly documented on GitHub. Thus you will be able to demonstrate your contributions and skills to future employers. 
+
+Students who participate in authoring published work will be listed as co-authors. (Details to be announced).
+
+Students who make substantial contributions to the programming aspects of this project will be eligible for a letter of reference from Professor Swenson recognizing their skills with the languages and technologies used. (Details to be announced). 
+
+Students who make substantial contributions to the literature review aspects of this project will similarly be eligible for a letter of reference recognizing their contributions. (Details to be announced). 
+
 ## Open project components
 
