@@ -8,11 +8,13 @@ In this portion of the project we comb through well over a million pain-related 
 Students involved in this portion of the project will be using the following languages/technologies:
 * Python
 * MySQL
+
 This aspect makes heavy use of the following python libraries:
+* Natural language toolkit (what it sounds like)
+* Networkx (network analysis)
+* Nose (unit testing framework)
 * Pandas (statistical analysis)
 * Seaborn (data visualization)
-* Networkx (network analysis)
-* Natural language toolkit (what it sounds like)
 
 ## Open project components
 
